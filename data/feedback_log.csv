@@ -1,0 +1,5 @@
+﻿timestamp,ticket_id,channel,complaint_text,predicted_department,predicted_urgency,department_confidence,urgency_confidence,final_department,final_urgency,model_accepted,override_reason
+2026-12-30 20:57:51,CMP-205537,WhatsApp,"توجد نفايات في الطريق وتعيق الحركة بشكل كبير 
+",النفايات,عاجل,0.4304,0.5261,المياه,عادي,False,كلمة عامية أو غير مألوفة للنموذج
+2026-12-30 20:57:53,CMP-205537,WhatsApp,"توجد نفايات في الطريق وتعيق الحركة بشكل كبير 
+",النفايات,عاجل,0.4304,0.5261,المياه,عادي,False,كلمة عامية أو غير مألوفة للنموذج
